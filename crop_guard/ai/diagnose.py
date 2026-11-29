@@ -133,7 +133,6 @@ async def diagnose(
             response = await client.messages.create(
                 model=settings.claude_model,
                 max_tokens=1500,
-                temperature=0.1,
                 system=system_prompt,
                 messages=messages,
             )
