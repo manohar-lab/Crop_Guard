@@ -1,6 +1,5 @@
 """Tests for configuration settings."""
 
-import os
 from crop_guard.config import Settings
 
 

@@ -2,9 +2,9 @@
 
 import os
 from functools import lru_cache
-from typing import List
-from pydantic import BaseModel, Field
+
 from dotenv import load_dotenv
+from pydantic import BaseModel, Field
 
 load_dotenv()
 
@@ -19,7 +19,7 @@ class Settings(BaseModel):
         default_factory=lambda: os.getenv("DATABASE_URL", "sqlite+aiosqlite:///crop_guard.db")
     )
     env: str = Field(default_factory=lambda: os.getenv("ENV", "development").lower())
-    admin_ids: List[int] = Field(default_factory=list)
+    admin_ids: list[int] = Field(default_factory=list)
     max_diagnoses_per_hour: int = 10
 
     def __init__(self, **data):

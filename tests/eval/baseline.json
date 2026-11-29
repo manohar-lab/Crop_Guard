@@ -1,0 +1,6 @@
+{
+  "top_1_accuracy": 0.85,
+  "top_3_accuracy": 0.95,
+  "json_validity_rate": 1.0,
+  "max_allowed_drop_points": 0.02
+}

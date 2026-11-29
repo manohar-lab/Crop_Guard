@@ -1,30 +1,29 @@
-"""Tests for database models and async session operations."""
+"""Tests for database models and session operations."""
 
 import pytest
-import pytest_asyncio
-from sqlalchemy import select
-from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker, AsyncSession
-from crop_guard.db.models import Base, User, Diagnosis, Feedback
+from sqlalchemy import create_engine, select
+from sqlalchemy.orm import Session, sessionmaker
+
+from crop_guard.db.models import Diagnosis, Feedback, User
 from crop_guard.db.session import init_db
 
 
-@pytest_asyncio.fixture
-async def async_session():
-    engine = create_async_engine("sqlite+aiosqlite:///:memory:", echo=False)
-    await init_db(engine)
-    session_factory = async_sessionmaker(bind=engine, class_=AsyncSession, expire_on_commit=False)
-    async with session_factory() as session:
+@pytest.fixture
+def db_session():
+    engine = create_engine("sqlite:///:memory:", echo=False)
+    init_db(engine)
+    session_factory = sessionmaker(bind=engine, class_=Session, expire_on_commit=False)
+    with session_factory() as session:
         yield session
-    await engine.dispose()
+    engine.dispose()
 
 
-@pytest.mark.asyncio
-async def test_create_user_and_diagnosis_and_feedback(async_session: AsyncSession):
+def test_create_user_and_diagnosis_and_feedback(db_session: Session):
     user = User(telegram_id=987654321, language="hi")
-    async_session.add(user)
-    await async_session.commit()
+    db_session.add(user)
+    db_session.commit()
 
-    retrieved_user = await async_session.get(User, 987654321)
+    retrieved_user = db_session.get(User, 987654321)
     assert retrieved_user is not None
     assert retrieved_user.language == "hi"
 
@@ -39,8 +38,8 @@ async def test_create_user_and_diagnosis_and_feedback(async_session: AsyncSessio
         model_version="claude-sonnet-5-5",
         latency_ms=1240,
     )
-    async_session.add(diag)
-    await async_session.commit()
+    db_session.add(diag)
+    db_session.commit()
 
     assert diag.id is not None
 
@@ -50,10 +49,10 @@ async def test_create_user_and_diagnosis_and_feedback(async_session: AsyncSessio
         comment="Great advice",
         correct_label=None,
     )
-    async_session.add(fb)
-    await async_session.commit()
+    db_session.add(fb)
+    db_session.commit()
 
-    res = await async_session.execute(select(Feedback).where(Feedback.diagnosis_id == diag.id))
+    res = db_session.execute(select(Feedback).where(Feedback.diagnosis_id == diag.id))
     retrieved_fb = res.scalar_one_or_none()
     assert retrieved_fb is not None
     assert retrieved_fb.rating == "helpful"

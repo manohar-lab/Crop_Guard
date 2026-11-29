@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: crop_guard_db
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cropuser}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-croppassword}
+      POSTGRES_DB: ${POSTGRES_DB:-crop_guard}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cropuser} -d ${POSTGRES_DB:-crop_guard}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crop_guard_bot
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - CLAUDE_MODEL=${CLAUDE_MODEL:-claude-sonnet-5-5}
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-cropuser}:${POSTGRES_PASSWORD:-croppassword}@db:5432/${POSTGRES_DB:-crop_guard}
+      - ENV=${ENV:-production}
+      - ADMIN_IDS=${ADMIN_IDS}
+      - WEBHOOK_URL=${WEBHOOK_URL}
+      - PORT=8080
+    ports:
+      - "8080:8080"
+
+volumes:
+  postgres_data:

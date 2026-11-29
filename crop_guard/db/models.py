@@ -1,14 +1,13 @@
 """SQLAlchemy models for CropGuard."""
 
-from datetime import datetime, timezone
-from typing import Optional
+from datetime import UTC, datetime
+
 from sqlalchemy import BigInteger, DateTime, Float, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 
 class Base(DeclarativeBase):
     """Base class for all models."""
-    pass
 
 
 class User(Base):
@@ -20,7 +19,7 @@ class User(Base):
     language: Mapped[str] = mapped_column(String(10), default="en", nullable=False)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
-        default=lambda: datetime.now(timezone.utc),
+        default=lambda: datetime.now(UTC),
         nullable=False,
     )
 
@@ -42,16 +41,16 @@ class Diagnosis(Base):
         BigInteger, ForeignKey("users.telegram_id", ondelete="CASCADE"), index=True, nullable=False
     )
     image_hash: Mapped[str] = mapped_column(String(64), index=True, nullable=False)
-    description: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
-    crop: Mapped[Optional[str]] = mapped_column(String(100), nullable=True)
-    top_diagnosis: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
-    confidence: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
-    raw_json: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
-    model_version: Mapped[Optional[str]] = mapped_column(String(100), nullable=True)
-    latency_ms: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
+    description: Mapped[str | None] = mapped_column(Text, nullable=True)
+    crop: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    top_diagnosis: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    confidence: Mapped[float | None] = mapped_column(Float, nullable=True)
+    raw_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    model_version: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    latency_ms: Mapped[int | None] = mapped_column(Integer, nullable=True)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
-        default=lambda: datetime.now(timezone.utc),
+        default=lambda: datetime.now(UTC),
         nullable=False,
         index=True,
     )
@@ -75,11 +74,11 @@ class Feedback(Base):
         Integer, ForeignKey("diagnoses.id", ondelete="CASCADE"), index=True, nullable=False
     )
     rating: Mapped[str] = mapped_column(String(50), nullable=False)  # helpful, not_correct
-    comment: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
-    correct_label: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
+    comment: Mapped[str | None] = mapped_column(Text, nullable=True)
+    correct_label: Mapped[str | None] = mapped_column(String(255), nullable=True)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
-        default=lambda: datetime.now(timezone.utc),
+        default=lambda: datetime.now(UTC),
         nullable=False,
     )
 

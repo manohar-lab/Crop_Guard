@@ -1,6 +1,22 @@
 """Database module for CropGuard."""
 
-from crop_guard.db.models import Base, User, Diagnosis, Feedback
-from crop_guard.db.session import get_db, init_db, AsyncSessionLocal
+from crop_guard.db.models import Base, Diagnosis, Feedback, User
+from crop_guard.db.session import (
+    AsyncSessionLocal,
+    SessionLocal,
+    get_async_db,
+    get_db,
+    init_db,
+)
 
-__all__ = ["Base", "User", "Diagnosis", "Feedback", "get_db", "init_db", "AsyncSessionLocal"]
+__all__ = [
+    "AsyncSessionLocal",
+    "Base",
+    "Diagnosis",
+    "Feedback",
+    "SessionLocal",
+    "User",
+    "get_async_db",
+    "get_db",
+    "init_db",
+]

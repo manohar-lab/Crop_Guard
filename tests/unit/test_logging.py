@@ -2,6 +2,7 @@
 
 import json
 import logging
+
 from crop_guard.logging_config import JSONFormatter
 
 

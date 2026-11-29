@@ -1,0 +1,1000 @@
+[
+  {
+    "key": "mancozeb_75_wp",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Mancozeb 75% WP",
+      "hi": "मैनकोजेब 75% डब्ल्यूपी",
+      "kn": "ಮ್ಯಾಂಕೋಜೆಬ್ 75% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "மேன்கோசெப் 75% WP",
+      "te": "మాంకోజెబ్ 75% WP"
+    },
+    "active_ingredient": "Mancozeb 75% WP",
+    "dose": {
+      "per_litre_water": "2.0 - 2.5 g",
+      "per_acre": "600 - 800 g in 200 L water",
+      "notes": "Ensure thorough coverage of both upper and lower leaf surfaces"
+    },
+    "application": "Foliar spray at the first appearance of dark spots with concentric rings; repeat at 10-14 day intervals.",
+    "pre_harvest_interval_days": 7,
+    "safety": [
+      "Wear protective gloves, eye protection, and face mask during mixing and spraying.",
+      "Do not spray against the wind or during hot midday hours.",
+      "Keep cattle and poultry away from sprayed areas for at least 24 hours."
+    ],
+    "avoid_when": [
+      "Within 3 hours of expected rain.",
+      "During peak sunlight (spray in early morning or late afternoon)."
+    ],
+    "applicable_to": [
+      "tomato:early_blight",
+      "potato:early_blight",
+      "maize:turcicum_leaf_blight"
+    ],
+    "source": "ICAR-IIHR Tomato Disease Package of Practices & CIB&RC Label Claim",
+    "verified": false
+  },
+  {
+    "key": "copper_oxychloride_50_wp",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Copper Oxychloride 50% WP",
+      "hi": "कॉपर ऑक्सीक्लोराइड 50% डब्ल्यूपी",
+      "kn": "ತಾಮ್ರದ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ 50% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "காப்பர் ஆக்ஸிகுளோரைடு 50% WP",
+      "te": "కాపర్ ఆక్సీక్లోరైడ్ 50% WP"
+    },
+    "active_ingredient": "Copper Oxychloride 50% WP",
+    "dose": {
+      "per_litre_water": "2.5 - 3.0 g",
+      "per_acre": "750 - 1000 g in 200-250 L water",
+      "notes": "Broad-spectrum contact fungicide and bactericide"
+    },
+    "application": "Spray foliage thoroughly at initial disease notice, repeating every 10-12 days if wet weather continues.",
+    "pre_harvest_interval_days": 10,
+    "safety": [
+      "Use protective clothing and mask; avoid skin contact or inhalation.",
+      "Wash equipment and hands thoroughly after application.",
+      "Do not contaminate farm ponds, canals, or water sources."
+    ],
+    "avoid_when": [
+      "Extreme dry heat or intense noon sunlight (risk of phytotoxicity).",
+      "Do not mix directly with highly acidic or alkaline chemicals."
+    ],
+    "applicable_to": [
+      "tomato:early_blight",
+      "tomato:bacterial_spot",
+      "cotton:bacterial_blight",
+      "rice:bacterial_leaf_blight"
+    ],
+    "source": "TNAU Agritech Portal - Crop Protection Guide & CIB&RC",
+    "verified": false
+  },
+  {
+    "key": "metalaxyl_mancozeb_72_wp",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Metalaxyl 8% + Mancozeb 64% WP",
+      "hi": "मेटालेक्सिल 8% + मैनकोजेब 64% डब्ल्यूपी",
+      "kn": "ಮೆಟಾಲಾಕ್ಸಿಲ್ 8% + ಮ್ಯಾಂಕೋಜೆಬ್ 64% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "மெட்டலாக்ஸில் 8% + மேன்கோசெப் 64% WP",
+      "te": "మెటలాక్సిల్ 8% + మాంకోజెబ్ 64% WP"
+    },
+    "active_ingredient": "Metalaxyl 8% + Mancozeb 64% WP",
+    "dose": {
+      "per_litre_water": "2.0 - 2.5 g",
+      "per_acre": "500 - 600 g in 200 L water",
+      "notes": "Systemic and contact combination effective against late blight"
+    },
+    "application": "Foliar spray when water-soaked lesions or cool humid conditions appear; repeat after 10 days if required.",
+    "pre_harvest_interval_days": 14,
+    "safety": [
+      "Wear rubber gloves, apron, and respirator mask.",
+      "Do not smoke, eat, or drink while handling pesticide.",
+      "Keep containers sealed in a cool, locked shed away from children."
+    ],
+    "avoid_when": [
+      "More than 2-3 consecutive applications to prevent pathogen resistance.",
+      "Within 4 hours of expected rainfall."
+    ],
+    "applicable_to": [
+      "potato:late_blight",
+      "tomato:late_blight"
+    ],
+    "source": "ICAR-CPRI Shimla Potato Production Manual & CIB&RC",
+    "verified": false
+  },
+  {
+    "key": "dimethomorph_50_wp",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Dimethomorph 50% WP",
+      "hi": "डाइमेथोमोर्फ 50% डब्ल्यूपी",
+      "kn": "ಡೈಮೆಥೊಮಾರ್ಫ್ 50% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "டைமெத்தோமார்ப் 50% WP",
+      "te": "డైమెథోమార్ఫ్ 50% WP"
+    },
+    "active_ingredient": "Dimethomorph 50% WP",
+    "dose": {
+      "per_litre_water": "1.0 - 1.5 g",
+      "per_acre": "250 - 300 g in 200 L water",
+      "notes": "Translaminar oomycete fungicide"
+    },
+    "application": "Apply at the earliest sign of late blight water-soaked spots, ensuring canopy penetration.",
+    "pre_harvest_interval_days": 14,
+    "safety": [
+      "Wear full protective gear; avoid breathing spray mist.",
+      "Store away from foodstuffs and animal feeds."
+    ],
+    "avoid_when": [
+      "Hot sunny midday conditions.",
+      "When rain is imminent within 2 hours."
+    ],
+    "applicable_to": [
+      "potato:late_blight",
+      "tomato:late_blight"
+    ],
+    "source": "ICAR-CPRI Late Blight Management Bulletin",
+    "verified": false
+  },
+  {
+    "key": "tricyclazole_75_wp",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Tricyclazole 75% WP",
+      "hi": "ट्राइसाइक्लाजोल 75% डब्ल्यूपी",
+      "kn": "ಟ್ರೈಸೈಕ್ಲಾಜೋಲ್ 75% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "ட்ரைசைக்ளஸோல் 75% WP",
+      "te": "ట్రైసైక్లాజోల్ 75% WP"
+    },
+    "active_ingredient": "Tricyclazole 75% WP",
+    "dose": {
+      "per_litre_water": "0.6 g",
+      "per_acre": "120 g in 200 L water",
+      "notes": "Highly systemic blast-specific fungicide"
+    },
+    "application": "Spray upon first sighting of spindle-shaped blast lesions or at booting stage in endemic areas.",
+    "pre_harvest_interval_days": 30,
+    "safety": [
+      "Wear protective gear including gloves, mask, and goggles.",
+      "Do not drain paddy water into public water bodies for 7 days post-spray."
+    ],
+    "avoid_when": [
+      "During heavy wind or strong rain showers.",
+      "Avoid excess nitrogenous fertilizer top dressing during blast outbreak."
+    ],
+    "applicable_to": [
+      "rice:blast"
+    ],
+    "source": "ICAR-NRRI Cuttack Rice Pathology Guidelines & CIB&RC",
+    "verified": false
+  },
+  {
+    "key": "hexaconazole_5_ec",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Hexaconazole 5% EC",
+      "hi": "हेक्साकोनाजोल 5% ईसी",
+      "kn": "ಹೆಕ್ಸಾಕೊನಾಜೋಲ್ 5% ಇಸಿ",
+      "ta": "ஹெக்ஸாகோனசோல் 5% EC",
+      "te": "హెక్సాకోనాజోల్ 5% EC"
+    },
+    "active_ingredient": "Hexaconazole 5% EC",
+    "dose": {
+      "per_litre_water": "2.0 ml",
+      "per_acre": "400 ml in 200 L water",
+      "notes": "Broad-spectrum triazole systemic fungicide"
+    },
+    "application": "Direct spray towards the lower stem and leaf sheath where sheath blight lesions appear.",
+    "pre_harvest_interval_days": 30,
+    "safety": [
+      "Avoid inhaling mist or skin contact.",
+      "Dangerous to fish and aquatic life; keep away from water bodies."
+    ],
+    "avoid_when": [
+      "Do not apply when temperature exceeds 35°C.",
+      "Avoid during full blooming/flowering."
+    ],
+    "applicable_to": [
+      "rice:sheath_blight",
+      "chilli:anthracnose"
+    ],
+    "source": "PAU Ludhiana Package of Practices & CIB&RC",
+    "verified": false
+  },
+  {
+    "key": "validamycin_3_l",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Validamycin 3% L",
+      "hi": "वैलिडामाइसिन 3% एल",
+      "kn": "ವ್ಯಾಲಿಡಾಮೈಸಿನ್ 3% ಎಲ್",
+      "ta": "வாலிடமைசின் 3% L",
+      "te": "వాలిడామైసిన్ 3% L"
+    },
+    "active_ingredient": "Validamycin 3% L",
+    "dose": {
+      "per_litre_water": "2.0 - 2.5 ml",
+      "per_acre": "400 - 500 ml in 200 L water",
+      "notes": "Antibiotic antifungal effective against Rhizoctonia"
+    },
+    "application": "Spray targeted at the plant base at early tillering to booting when lesions appear on leaf sheath.",
+    "pre_harvest_interval_days": 15,
+    "safety": [
+      "Wear protective gear; wash skin with soap if contact occurs.",
+      "Store in original container in a dry, cool place."
+    ],
+    "avoid_when": [
+      "Within 2 hours of anticipated rain."
+    ],
+    "applicable_to": [
+      "rice:sheath_blight"
+    ],
+    "source": "ICAR-NRRI Rice Diseases Advisory",
+    "verified": false
+  },
+  {
+    "key": "propiconazole_25_ec",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Propiconazole 25% EC",
+      "hi": "प्रोपीकोनाजोल 25% ईसी",
+      "kn": "ಪ್ರೊಪಿಕೊನಾಜೋಲ್ 25% ಇಸಿ",
+      "ta": "புரோபிகோனசோல் 25% EC",
+      "te": "ప్రొపికోనాజోల్ 25% EC"
+    },
+    "active_ingredient": "Propiconazole 25% EC",
+    "dose": {
+      "per_litre_water": "1.0 ml",
+      "per_acre": "200 ml in 200 L water",
+      "notes": "Systemic triazole fungicide for cereal rusts"
+    },
+    "application": "Foliar spray at initial signs of yellow rust stripes on wheat leaves; repeat after 15 days if stripe rust spreads.",
+    "pre_harvest_interval_days": 30,
+    "safety": [
+      "Wear protective eye goggles, gloves, and mask.",
+      "Wash hands and face with soap and water after spraying."
+    ],
+    "avoid_when": [
+      "High wind conditions causing spray drift.",
+      "Late dough stage when grain is nearly mature."
+    ],
+    "applicable_to": [
+      "wheat:yellow_rust",
+      "wheat:brown_rust"
+    ],
+    "source": "ICAR-IIWBR Karnal Wheat Disease Guidelines",
+    "verified": false
+  },
+  {
+    "key": "carboxin_37_5_thiram_37_5_ds",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Carboxin 37.5% + Thiram 37.5% DS",
+      "hi": "कार्बोक्सिन 37.5% + थीरम 37.5% डीएस",
+      "kn": "ಕಾರ್ಬಾಕ್ಸಿನ್ 37.5% + ಥಿರಮ್ 37.5% ಡಿಎಸ್",
+      "ta": "கார்பாக்ஸின் 37.5% + தீரம் 37.5% DS",
+      "te": "కార్బాక్సిన్ 37.5% + థిరామ్ 37.5% DS"
+    },
+    "active_ingredient": "Carboxin 37.5% + Thiram 37.5% DS",
+    "dose": {
+      "per_litre_water": "TO_BE_VERIFIED",
+      "per_acre": "2.5 g per kg seed",
+      "notes": "Dry seed dressing fungicide formulation"
+    },
+    "application": "Thoroughly mix with dry seeds before sowing to eradicate internal mycelium of loose smut.",
+    "pre_harvest_interval_days": null,
+    "safety": [
+      "Do not handle treated seeds with bare hands.",
+      "Never use treated seeds for human consumption or livestock feed."
+    ],
+    "avoid_when": [
+      "Do not treat cracked or damaged seed coats."
+    ],
+    "applicable_to": [
+      "wheat:loose_smut"
+    ],
+    "source": "ICAR-IIWBR Seed Treatment Protocol",
+    "verified": false
+  },
+  {
+    "key": "streptocycline_90_10",
+    "type": "bactericide",
+    "display_name": {
+      "en": "Streptocycline (Streptomycin Sulphate 90% + Tetracycline HCl 10%)",
+      "hi": "स्ट्रेप्टोसाइक्लिन (स्ट्रेप्टोमाइसिन 90% + टेट्रासाइक्लिन 10%)",
+      "kn": "ಸ್ಟ್ರೆಪ್ಟೊಸೈಕ್ಲಿನ್ (ಸ್ಟ್ರೆಪ್ಟೊಮೈಸಿನ್ 90% + ಟೆಟ್ರಾಸೈಕ್ಲಿನ್ 10%)",
+      "ta": "ஸ்ட்ரெப்டோசைக்ளின் (ஸ்ட்ரெப்டோமைசின் 90% + டெட்ராசைக்ளின் 10%)",
+      "te": "స్ట్రెప్టోసైక్లిన్ (స్ట్రెప్టోమైసిన్ 90% + టెట్రాసైక్లిన్ 10%)"
+    },
+    "active_ingredient": "Streptomycin Sulphate 90% + Tetracycline Hydrochloride 10% SP",
+    "dose": {
+      "per_litre_water": "0.1 - 0.15 g (1 - 1.5 g in 10 L water)",
+      "per_acre": "20 - 30 g in 200 L water",
+      "notes": "Often tank-mixed with Copper Oxychloride (2.0 g/L) for synergistic control"
+    },
+    "application": "Foliar spray upon first water-soaked bacterial leaf lesions; repeat after 10-12 days if wet, windy weather persists.",
+    "pre_harvest_interval_days": 15,
+    "safety": [
+      "Wear mask and gloves; avoid inhaling fine antibiotic dust.",
+      "Strictly follow recommended concentrations to prevent resistant bacterial strains."
+    ],
+    "avoid_when": [
+      "Sunny afternoons with low humidity.",
+      "Routine preventive use without disease confirmation."
+    ],
+    "applicable_to": [
+      "rice:bacterial_leaf_blight",
+      "cotton:bacterial_blight",
+      "tomato:bacterial_spot"
+    ],
+    "source": "ICAR-CRRI Cuttack & State University Package of Practices",
+    "verified": false
+  },
+  {
+    "key": "azoxystrobin_difenoconazole_sc",
+    "type": "fungicide",
+    "display_name": {
+      "en": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+      "hi": "एजॉक्सीस्ट्रोबिन 18.2% + डाइफेनोकोनाजोल 11.4% एससी",
+      "kn": "ಅಜಾಕ್ಸಿಸ್ಟ್ರೋಬಿನ್ 18.2% + ಡಿಫೆನೊಕೊನಾಜೋಲ್ 11.4% ಎಸ್ಸಿ",
+      "ta": "அஸாக்ஸிஸ்ட்ரோபின் 18.2% + டிஃபெனோகோனசோல் 11.4% SC",
+      "te": "అజోక్సిస్ట్రోబిన్ 18.2% + డైఫెనోకోనాజోల్ 11.4% SC"
+    },
+    "active_ingredient": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+    "dose": {
+      "per_litre_water": "1.0 ml",
+      "per_acre": "200 ml in 200 L water",
+      "notes": "Dual mode of action: strobilurin + triazole"
+    },
+    "application": "Spray foliage at initial sighting of anthracnose sunken circular spots on fruits or leaves.",
+    "pre_harvest_interval_days": 7,
+    "safety": [
+      "Wear personal protective equipment.",
+      "Toxic to aquatic organisms; do not spray near fish ponds."
+    ],
+    "avoid_when": [
+      "During peak honeybee foraging hours.",
+      "More than two consecutive sprays to limit resistance risk."
+    ],
+    "applicable_to": [
+      "chilli:anthracnose",
+      "tomato:early_blight"
+    ],
+    "source": "CIB&RC Registered Claims for Chilli & Tomato",
+    "verified": false
+  },
+  {
+    "key": "chlorantraniliprole_18_5_sc",
+    "type": "insecticide",
+    "display_name": {
+      "en": "Chlorantraniliprole 18.5% SC",
+      "hi": "क्लोरेंट्रानिलिप्रोल 18.5% एससी",
+      "kn": "ಕ್ಲೋರಾಂಟ್ರಾನಿಲಿಪ್ರೋಲ್ 18.5% ಎಸ್ಸಿ",
+      "ta": "குளோரான்ட்ரனிலிப்ரோல் 18.5% SC",
+      "te": "క్లోరాంట్రానిలిప్రోల్ 18.5% SC"
+    },
+    "active_ingredient": "Chlorantraniliprole 18.5% SC",
+    "dose": {
+      "per_litre_water": "0.3 - 0.4 ml",
+      "per_acre": "60 - 80 ml in 200 L water",
+      "notes": "Direct spray deep into the plant whorl for Fall Armyworm"
+    },
+    "application": "Apply at early instar larval stage into maize whorls or cotton squares/bolls.",
+    "pre_harvest_interval_days": 14,
+    "safety": [
+      "Wear protective gear; store locked away from children.",
+      "Safe disposal of empty containers by triple rinsing and puncturing."
+    ],
+    "avoid_when": [
+      "High wind speeds causing spray drift.",
+      "Avoid indiscriminate repeated use."
+    ],
+    "applicable_to": [
+      "maize:fall_armyworm",
+      "cotton:pink_bollworm",
+      "tomato:fruit_borer"
+    ],
+    "source": "ICAR-IIMR Maize Fall Armyworm Management Guidelines",
+    "verified": false
+  },
+  {
+    "key": "emamectin_benzoate_5_sg",
+    "type": "insecticide",
+    "display_name": {
+      "en": "Emamectin Benzoate 5% SG",
+      "hi": "इमामेक्टिन बेंजोएट 5% एसजी",
+      "kn": "ಎಮಾಮೆಕ್ಟಿನ್ ಬೆಂಜೊಯೆಟ್ 5% ಎಸ್ಜಿ",
+      "ta": "எமமெக்டின் பென்சோயேட் 5% SG",
+      "te": "ఎమామెక్టిన్ బెంజోయేట్ 5% SG"
+    },
+    "active_ingredient": "Emamectin Benzoate 5% SG",
+    "dose": {
+      "per_litre_water": "0.4 - 0.5 g",
+      "per_acre": "80 - 100 g in 200 L water",
+      "notes": "Target young larvae before they bore into fruits/bolls"
+    },
+    "application": "Foliar spray upon noticing young caterpillar feeding or egg masses; repeat after 10-12 days if needed.",
+    "pre_harvest_interval_days": 5,
+    "safety": [
+      "Wear gloves and protective mask.",
+      "Do not spray during wind; toxic to bees during active flight."
+    ],
+    "avoid_when": [
+      "Midday hours when bees are active; spray late afternoon."
+    ],
+    "applicable_to": [
+      "cotton:pink_bollworm",
+      "maize:fall_armyworm",
+      "tomato:fruit_borer"
+    ],
+    "source": "ICAR-CICR Cotton Pest Management Bulletin & CIB&RC",
+    "verified": false
+  },
+  {
+    "key": "spinetoram_11_7_sc",
+    "type": "insecticide",
+    "display_name": {
+      "en": "Spinetoram 11.7% SC",
+      "hi": "स्पिनिटोरम 11.7% एससी",
+      "kn": "ಸ್ಪಿನೆಟೋರಾಮ್ 11.7% ಎಸ್ಸಿ",
+      "ta": "ஸ்பினெடோரம் 11.7% SC",
+      "te": "స్పినెటోరామ్ 11.7% SC"
+    },
+    "active_ingredient": "Spinetoram 11.7% SC",
+    "dose": {
+      "per_litre_water": "0.8 - 1.0 ml",
+      "per_acre": "160 - 200 ml in 200 L water",
+      "notes": "Highly effective against thrips and leaf miners"
+    },
+    "application": "Spray foliage thoroughly focusing on growing tips, underside of leaves, and flower buds.",
+    "pre_harvest_interval_days": 7,
+    "safety": [
+      "Wear PPE kit; do not inhale spray fumes.",
+      "Keep livestock away from treated area for 48 hours."
+    ],
+    "avoid_when": [
+      "During peak pollination hours to safeguard honeybees."
+    ],
+    "applicable_to": [
+      "chilli:thrips",
+      "cotton:thrips"
+    ],
+    "source": "CIB&RC Registered Pesticides Label - Chilli Thrips",
+    "verified": false
+  },
+  {
+    "key": "imidacloprid_17_8_sl",
+    "type": "insecticide",
+    "display_name": {
+      "en": "Imidacloprid 17.8% SL",
+      "hi": "इमिडाक्लोप्रिड 17.8% एसएल",
+      "kn": "ಇಮಿಡಾಕ್ಲೋಪ್ರಿಡ್ 17.8% ಎಸ್ಎಲ್",
+      "ta": "இமிடாக்குளோபிரிட் 17.8% SL",
+      "te": "ఇమిడాక్లోప్రిడ్ 17.8% SL"
+    },
+    "active_ingredient": "Imidacloprid 17.8% SL",
+    "dose": {
+      "per_litre_water": "0.3 - 0.5 ml",
+      "per_acre": "60 - 80 ml in 200 L water",
+      "notes": "Systemic neonicotinoid targeting sap-sucking vectors (whiteflies/aphids)"
+    },
+    "application": "Apply at the first sign of whitefly colonies on the undersides of leaves to curb virus transmission.",
+    "pre_harvest_interval_days": 15,
+    "safety": [
+      "Highly toxic to bees; strictly avoid during flowering period.",
+      "Wear rubber gloves and face shield when handling concentrate."
+    ],
+    "avoid_when": [
+      "Flowering stage when honeybees and pollinators are foraging.",
+      "Within 3 days before harvest."
+    ],
+    "applicable_to": [
+      "tomato:leaf_curl_virus",
+      "chilli:leaf_curl",
+      "cotton:whitefly"
+    ],
+    "source": "State Agricultural Universities (SAUs) Package of Practices",
+    "verified": false
+  },
+  {
+    "key": "neem_oil_1500_ppm",
+    "type": "organic",
+    "display_name": {
+      "en": "Neem Oil 1500 PPM (Azadirachtin 0.15%)",
+      "hi": "नीम का तेल 1500 पीपीएम",
+      "kn": "ಬೇವು ಎಣ್ಣೆ 1500 ಪಿಪಿಎಂ",
+      "ta": "வேப்பெண்ணெய் 1500 PPM",
+      "te": "వేప నూనె 1500 PPM"
+    },
+    "active_ingredient": "Azadirachtin 0.15% EC (Neem Oil 1500 PPM)",
+    "dose": {
+      "per_litre_water": "3.0 - 5.0 ml",
+      "per_acre": "600 - 1000 ml in 200 L water",
+      "notes": "Mix with 1 ml liquid soap or mild detergent per litre water as an emulsifier"
+    },
+    "application": "Foliar spray thoroughly on leaves, especially undersides, in the evening.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Eco-friendly organic biopesticide with minimal mammalian toxicity.",
+      "Wear basic goggles and mask to prevent eye irritation from oil emulsion."
+    ],
+    "avoid_when": [
+      "Hot midday hours to prevent leaf scorching.",
+      "Within 2 hours of rainfall."
+    ],
+    "applicable_to": [
+      "tomato:leaf_curl_virus",
+      "chilli:thrips",
+      "cotton:whitefly",
+      "maize:fall_armyworm"
+    ],
+    "source": "National Centre for Organic and Natural Farming (NCONF) Guidelines",
+    "verified": false
+  },
+  {
+    "key": "trichoderma_viride_1_wp",
+    "type": "organic",
+    "display_name": {
+      "en": "Trichoderma viride 1% WP",
+      "hi": "ट्राइकोडर्मा विरिडे 1% डब्ल्यूपी",
+      "kn": "ಟ್ರೈಕೋಡರ್ಮಾ ವಿರಿಡೆ 1% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "ட்ரைக்கோடெர்மா விரிடி 1% WP",
+      "te": "ట్రైకోడెర్మా విరిడే 1% WP"
+    },
+    "active_ingredient": "Trichoderma viride (min 2 x 10^6 cfu/g)",
+    "dose": {
+      "per_litre_water": "5.0 - 10.0 g",
+      "per_acre": "1.0 - 2.0 kg mixed with 100 kg well-decomposed FYM/compost",
+      "notes": "Biological bio-fungicide that parasitizes soil-borne fungal pathogens"
+    },
+    "application": "Apply to moist soil around the root zone or as seed sett treatment; keep soil moist.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Safe bioagent; harmless to humans, beneficial insects, and livestock.",
+      "Store bio-pack in a cool, shaded place; use before expiry date."
+    ],
+    "avoid_when": [
+      "Do not mix with chemical fungicides or apply within 7 days of fungicide drenching.",
+      "Avoid dry, parched soil conditions without irrigation."
+    ],
+    "applicable_to": [
+      "sugarcane:red_rot",
+      "tomato:early_blight",
+      "potato:late_blight",
+      "rice:sheath_blight"
+    ],
+    "source": "ICAR-SBI Coimbatore Red Rot Bio-Control Advisory",
+    "verified": false
+  },
+  {
+    "key": "pseudomonas_fluorescens_1_wp",
+    "type": "organic",
+    "display_name": {
+      "en": "Pseudomonas fluorescens 1% WP",
+      "hi": "स्यूडोमोनास फ्लोरेसेंस 1% डब्ल्यूपी",
+      "kn": "ಸ್ಯೂಡೋಮೊನಾಸ್ ಫ್ಲೋರೊಸೆನ್ಸ್ 1% ಡಬ್ಲ್ಯೂಪಿ",
+      "ta": "சூடோமோனாஸ் ஃப்ளோரசன்ஸ் 1% WP",
+      "te": "సూడోమోనాస్ ఫ్లోరోసెన్స్ 1% WP"
+    },
+    "active_ingredient": "Pseudomonas fluorescens (min 1 x 10^8 cfu/g)",
+    "dose": {
+      "per_litre_water": "5.0 - 10.0 g",
+      "per_acre": "1.0 kg in 200 L water for foliar spray",
+      "notes": "Antagonistic bio-bactericide and plant growth-promoting rhizobacteria"
+    },
+    "application": "Foliar spray at 30 and 45 days after planting, or root dip/seed treatment.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Safe biological product.",
+      "Store away from direct sunlight in cool conditions."
+    ],
+    "avoid_when": [
+      "Do not tank-mix with chemical copper bactericides or systemic fungicides."
+    ],
+    "applicable_to": [
+      "rice:blast",
+      "rice:bacterial_leaf_blight",
+      "tomato:bacterial_spot"
+    ],
+    "source": "TNAU Bio-inputs and Disease Management Advisory",
+    "verified": false
+  },
+  {
+    "key": "bacillus_thuringiensis_var_kurstaki",
+    "type": "organic",
+    "display_name": {
+      "en": "Bacillus thuringiensis var. kurstaki (Bt)",
+      "hi": "बैसिलस थुरिंजिएंसिस (बीटी)",
+      "kn": "ಬ್ಯಾಸಿಲಸ್ ತುರಿಂಜಿಯೆನ್ಸಿಸ್ (ಬಿಟಿ)",
+      "ta": "பேசில்லஸ் துரிஞ்சியென்சிஸ் (Bt)",
+      "te": "బాసిల్లస్ తురింజియెన్సిస్ (Bt)"
+    },
+    "active_ingredient": "Bacillus thuringiensis var. kurstaki WP/liquid",
+    "dose": {
+      "per_litre_water": "2.0 g or ml",
+      "per_acre": "400 g in 200 L water",
+      "notes": "Biological microbial insecticide effective against young lepidopteran caterpillars"
+    },
+    "application": "Spray foliage and plant whorls in the evening when young larvae are actively feeding.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Non-toxic to humans, mammals, and natural predators.",
+      "Wash hands after application."
+    ],
+    "avoid_when": [
+      "Direct midday sunlight (UV degrades Bt crystal endotoxin)."
+    ],
+    "applicable_to": [
+      "maize:fall_armyworm",
+      "cotton:pink_bollworm"
+    ],
+    "source": "ICAR-NBAIR Bengaluru Bio-Agent Advisory",
+    "verified": false
+  },
+  {
+    "key": "yellow_sticky_traps",
+    "type": "cultural",
+    "display_name": {
+      "en": "Yellow Sticky Traps",
+      "hi": "पीले चिपचिपे जाल (येलो स्टिकी ट्रैप)",
+      "kn": "ಹಳದಿ ಅಂಟು ಬಲೆಗಳು",
+      "ta": "மஞ்சள் ஒட்டும் பொறி",
+      "te": "పసుపు జిగురు ట్రాప్లు"
+    },
+    "active_ingredient": "Physical / Mechanical Control (Non-chemical)",
+    "dose": {
+      "per_litre_water": "None (mechanical trap)",
+      "per_acre": "10 - 15 traps per acre",
+      "notes": "Install at crop canopy height to trap whiteflies and aphids"
+    },
+    "application": "Mount yellow sticky traps 15-30 cm above crop canopy, moving upward as plants grow.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "100% non-chemical and safe for farmer and soil.",
+      "Clean off dust and replace traps when covered with insects."
+    ],
+    "avoid_when": [
+      "Avoid placing too close to ground where dirt can coat the adhesive."
+    ],
+    "applicable_to": [
+      "tomato:leaf_curl_virus",
+      "cotton:whitefly",
+      "chilli:leaf_curl"
+    ],
+    "source": "ICAR Integrated Pest Management (IPM) Module",
+    "verified": false
+  },
+  {
+    "key": "blue_sticky_traps",
+    "type": "cultural",
+    "display_name": {
+      "en": "Blue Sticky Traps",
+      "hi": "नीले चिपचिपे जाल (ब्लू स्टिकी ट्रैप)",
+      "kn": "ನೀಲಿ ಅಂಟು ಬಲೆಗಳು",
+      "ta": "நீல ஒட்டும் பொறி",
+      "te": "నీలిరంగు జిగురు ట్రాప్లు"
+    },
+    "active_ingredient": "Physical / Mechanical Control (Non-chemical)",
+    "dose": {
+      "per_litre_water": "None (mechanical trap)",
+      "per_acre": "10 - 15 traps per acre",
+      "notes": "Specifically attracts and traps thrips in chilli and vegetable fields"
+    },
+    "application": "Erect across the field on wooden stakes just above the plant canopy.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Safe, chemical-free monitoring and mass trapping tool."
+    ],
+    "avoid_when": [
+      "Do not place behind windbreaks where insect flight paths are blocked."
+    ],
+    "applicable_to": [
+      "chilli:thrips",
+      "cotton:thrips"
+    ],
+    "source": "ICAR-IIHR IPM Bulletin for Chilli Pests",
+    "verified": false
+  },
+  {
+    "key": "pheromone_trap_pink_bollworm",
+    "type": "cultural",
+    "display_name": {
+      "en": "Pheromone Traps for Pink Bollworm (Gossyplure)",
+      "hi": "फेरोमोन ट्रैप (पिंक बॉलवर्म के लिए गोसिप्लूर)",
+      "kn": "ಗುಲಾಬಿ ಕಾಯಿ ಕೊರೆಯುವ ಹುಳುವಿನ ಫೆರೋಮೋನ್ ಬಲೆ",
+      "ta": "இளஞ்சிவப்பு காய் துளைப்பான் இனக்கவர்ச்சி பொறி",
+      "te": "గులాబీ రంగు కాయ తొలుచు పురుగు ఫెరోమోన్ ట్రాప్"
+    },
+    "active_ingredient": "Gossyplure lure (Pheromone)",
+    "dose": {
+      "per_litre_water": "None (mechanical trap)",
+      "per_acre": "5 traps/acre for monitoring, 12-15 traps/acre for mass trapping",
+      "notes": "Change lure every 21-30 days"
+    },
+    "application": "Install traps 30 cm above cotton canopy starting 45 days after sowing.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Non-toxic pheromone bait; safe for non-target fauna."
+    ],
+    "avoid_when": [
+      "Do not touch lure with contaminated hands (e.g., cigarette smoke or pesticide residue)."
+    ],
+    "applicable_to": [
+      "cotton:pink_bollworm"
+    ],
+    "source": "ICAR-CICR Nagpur Pink Bollworm Management Advisory",
+    "verified": false
+  },
+  {
+    "key": "sett_treatment_hot_water_triadimefon",
+    "type": "cultural",
+    "display_name": {
+      "en": "Healthy Seed Sett Selection and Sett Dip",
+      "hi": "स्वस्थ गन्ने के बीज का चयन और उपचार",
+      "kn": "ಆರೋಗ್ಯಕರ ಕಬ್ಬಿನ ಬೀಜಗಳ ಆಯ್ಕೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ",
+      "ta": "ஆரோக்கியமான கரும்பு கரணை தேர்வு மற்றும் சிகிச்சை",
+      "te": "ఆరోగ్యకరమైన చెరకు విత్తన ఎంపిక మరియు శుద్ధి"
+    },
+    "active_ingredient": "Sett Dip with Carbendazim 50% WP (1 g/L) or Hot Water (52°C for 30 min)",
+    "dose": {
+      "per_litre_water": "1.0 g carbendazim per litre water",
+      "per_acre": "TO_BE_VERIFIED",
+      "notes": "Dip seed setts for 15 minutes prior to planting"
+    },
+    "application": "Dip 2-3 budded setts in prepared fungicide solution or aerated steam/hot water before planting in field.",
+    "pre_harvest_interval_days": null,
+    "safety": [
+      "Use rubber gloves when handling treated setts.",
+      "Plant only symptom-free, healthy certified seed canes."
+    ],
+    "avoid_when": [
+      "Never use setts from red rot or smut affected stubble fields."
+    ],
+    "applicable_to": [
+      "sugarcane:red_rot",
+      "sugarcane:smut"
+    ],
+    "source": "ICAR-SBI Coimbatore Sugarcane Production Manual",
+    "verified": false
+  },
+  {
+    "key": "field_drainage_and_clean_cultivation",
+    "type": "cultural",
+    "display_name": {
+      "en": "Field Drainage & Nitrogen Regulation",
+      "hi": "खेत में जल निकासी और यूरिया नियंत्रण",
+      "kn": "ಹೊಲದಲ್ಲಿ ನೀರು ಬಸಿದುಹೋಗುವಿಕೆ ಮತ್ತು ಯೂರಿಯಾ ನಿಯಂತ್ರಣ",
+      "ta": "வயல் வடிகால் மற்றும் நைட்ரஜன் ஒழுங்குமுறை",
+      "te": "పొలంలో నీటి పారుదల మరియు నత్రజని నియంత్రణ"
+    },
+    "active_ingredient": "Agronomic practice (Cultural)",
+    "dose": {
+      "per_litre_water": "None",
+      "per_acre": "None",
+      "notes": "Withhold excess nitrogen top-dressing and drain excess standing water"
+    },
+    "application": "Drain standing water from paddy field for 2-3 days; avoid further urea application until lesions dry up.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Standard farm safety."
+    ],
+    "avoid_when": [
+      "Do not drain water during drought spells."
+    ],
+    "applicable_to": [
+      "rice:bacterial_leaf_blight",
+      "rice:sheath_blight"
+    ],
+    "source": "ICAR-NRRI Cuttack Agronomy Advisory",
+    "verified": false
+  },
+  {
+    "key": "urea_foliar_spray_nitrogen",
+    "type": "fertilizer",
+    "display_name": {
+      "en": "Urea Foliar Spray (Nitrogen Deficiency Correction)",
+      "hi": "यूरिया पर्णीय छिड़काव (नाइट्रोजन की कमी सुधार)",
+      "kn": "ಯೂರಿಯಾ ಎಲೆಗಳ ಸಿಂಪಡಣೆ (ಸಾರಜನಕ ಕೊರತೆ ನಿವಾರಣೆ)",
+      "ta": "யூரியா இலைவழி தெளிப்பு (நைட்ரஜன் குறைபாடு சரிசெய்தல்)",
+      "te": "యూరియా పిచికారీ (నత్రజని లోప నివారణ)"
+    },
+    "active_ingredient": "Low-biuret Urea (46% N)",
+    "dose": {
+      "per_litre_water": "10.0 - 20.0 g (1 - 2% solution)",
+      "per_acre": "2.0 - 4.0 kg in 200 L water",
+      "notes": "Ensure biuret content is less than 0.5% to avoid leaf tip burn"
+    },
+    "application": "Spray foliage in early morning or late evening when older leaves exhibit uniform pale yellowish-green chlorosis.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Do not exceed 2% concentration to prevent osmotic scorching of foliage.",
+      "Wear eye protection and avoid skin contact."
+    ],
+    "avoid_when": [
+      "During hot sunny midday hours.",
+      "When plants are suffering severe moisture/water stress."
+    ],
+    "applicable_to": [
+      "tomato:nitrogen_deficiency",
+      "potato:nitrogen_deficiency",
+      "rice:nitrogen_deficiency",
+      "wheat:nitrogen_deficiency",
+      "maize:nitrogen_deficiency",
+      "cotton:nitrogen_deficiency"
+    ],
+    "source": "ICAR-IARI Soil Science & Agricultural Chemistry Advisory",
+    "verified": false
+  },
+  {
+    "key": "npk_19_19_19_foliar_phosphorus",
+    "type": "fertilizer",
+    "display_name": {
+      "en": "Water Soluble NPK 19:19:19 (Balanced / Phosphorus Boost)",
+      "hi": "घुलनशील एनपीके 19:19:19 (संतुलित / फास्फोरस आपूर्ति)",
+      "kn": "ನೀರಿನಲ್ಲಿ ಕರಗುವ ಎನ್‌ಪಿಕೆ 19:19:19",
+      "ta": "நீரில் கரையும் NPK 19:19:19",
+      "te": "నీటిలో కరిగే NPK 19:19:19"
+    },
+    "active_ingredient": "100% Water Soluble Fertilizer NPK 19:19:19",
+    "dose": {
+      "per_litre_water": "5.0 g (0.5% solution)",
+      "per_acre": "1.0 kg in 200 L water",
+      "notes": "Quick absorption through foliage for stunted crops with purplish leaves"
+    },
+    "application": "Spray uniformly over plant foliage at vegetative to early flowering stage when dark green/purplish leaf tinge is observed.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Safe mineral fertilizer grade.",
+      "Store sealed in waterproof dry bag away from moisture."
+    ],
+    "avoid_when": [
+      "Direct high-temperature noon sun."
+    ],
+    "applicable_to": [
+      "tomato:phosphorus_deficiency",
+      "potato:phosphorus_deficiency",
+      "maize:phosphorus_deficiency",
+      "wheat:phosphorus_deficiency"
+    ],
+    "source": "TNAU Agritech Portal Nutrient Management Guide",
+    "verified": false
+  },
+  {
+    "key": "potassium_nitrate_13_0_45",
+    "type": "fertilizer",
+    "display_name": {
+      "en": "Potassium Nitrate 13:0:45 (Potassium Deficiency Correction)",
+      "hi": "पोटेशियम नाइट्रेट 13:0:45 (पोटाश की कमी सुधार)",
+      "kn": "ಪೊಟ್ಯಾಸಿಯಮ್ ನೈಟ್ರೇಟ್ 13:0:45 (ಪೊಟ್ಯಾಶ್ ಕೊರತೆ ನಿವಾರಣೆ)",
+      "ta": "பொட்டாசியம் நைட்ரேட் 13:0:45 (பொட்டாஷ் குறைபாடு சரிசெய்தல்)",
+      "te": "పొటాషియం నైట్రేట్ 13:0:45 (పొటాష్ లోప నివారణ)"
+    },
+    "active_ingredient": "Water Soluble Potassium Nitrate (13% N + 45% K2O)",
+    "dose": {
+      "per_litre_water": "5.0 - 10.0 g (0.5 - 1.0% solution)",
+      "per_acre": "1.0 - 2.0 kg in 200 L water",
+      "notes": "Corrects marginal leaf scorching and strengthens stem resistance"
+    },
+    "application": "Apply as foliar spray when leaf margins show yellowing/browning necrosis, repeated 10-14 days later.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Oxidizing agent in bulk; keep away from open flames and combustible substances.",
+      "Wear gloves and safety goggles."
+    ],
+    "avoid_when": [
+      "Excessive concentration > 1.5% on tender young leaves."
+    ],
+    "applicable_to": [
+      "tomato:potassium_deficiency",
+      "potato:potassium_deficiency",
+      "cotton:potassium_deficiency",
+      "sugarcane:potassium_deficiency",
+      "rice:potassium_deficiency"
+    ],
+    "source": "ICAR-IISR Lucknow & CIB&RC Nutrient Management Guides",
+    "verified": false
+  },
+  {
+    "key": "zinc_sulphate_hepta_foliar",
+    "type": "fertilizer",
+    "display_name": {
+      "en": "Zinc Sulphate Heptahydrate 21% (Zinc Deficiency Correction)",
+      "hi": "जिंक सल्फेट 21% + बुझा हुआ चूना (जिंक की कमी सुधार)",
+      "kn": "ಜಿಂಕ್ ಸಲ್ಫೇಟ್ 21% (ಸತು ಕೊರತೆ ನಿವಾರಣೆ)",
+      "ta": "துத்தநாக சல்பேட் 21% (ஜிங்க் குறைபாடு சரிசெய்தல்)",
+      "te": "జింక్ సల్ఫేట్ 21% (జింక్ లోప నివారణ)"
+    },
+    "active_ingredient": "Zinc Sulphate Heptahydrate (Zn 21%, S 10%)",
+    "dose": {
+      "per_litre_water": "5.0 g ZnSO4 + 2.5 g Slaked Lime (Neutralized 0.5% spray)",
+      "per_acre": "1.0 kg ZnSO4 + 500 g Lime in 200 L water",
+      "notes": "Always neutralize with lime to prevent leaf acidity burn"
+    },
+    "application": "Foliar spray when interveinal chlorosis, white bud (in maize), or khaira rusty spots (in rice) appear.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Always add slaked lime suspension to neutralize acidity before foliar spraying.",
+      "Wear gloves and eye shield during preparation."
+    ],
+    "avoid_when": [
+      "Do not mix directly with phosphatic fertilizers (DAP/SSP) in the same spray tank."
+    ],
+    "applicable_to": [
+      "rice:zinc_deficiency",
+      "maize:zinc_deficiency",
+      "wheat:zinc_deficiency",
+      "tomato:zinc_deficiency"
+    ],
+    "source": "PAU Ludhiana & ICAR-IIRR Hyderabad Khaira Disease Advisory",
+    "verified": false
+  },
+  {
+    "key": "ferrous_sulphate_foliar",
+    "type": "fertilizer",
+    "display_name": {
+      "en": "Ferrous Sulphate 19% + Citric Acid (Iron Deficiency Correction)",
+      "hi": "फेरस सल्फेट 19% + साइट्रिक एसिड (लोहा / आयरन की कमी सुधार)",
+      "kn": "ಫೆರಸ್ ಸಲ್ಫೇಟ್ 19% (ಕಬ್ಬಿಣದ ಕೊರತೆ ನಿವಾರಣೆ)",
+      "ta": "பெர்ரஸ் சல்பேட் 19% (இரும்பு குறைபாடு சரிசெய்தல்)",
+      "te": "ఫెర్రస్ సల్ఫేట్ 19% (ఇనుము లోప నివారణ)"
+    },
+    "active_ingredient": "Ferrous Sulphate Heptahydrate (Fe 19%)",
+    "dose": {
+      "per_litre_water": "5.0 g FeSO4 + 1.0 g Citric Acid",
+      "per_acre": "1.0 kg FeSO4 + 200 g Citric Acid in 200 L water",
+      "notes": "Citric acid maintains iron in available chelated Fe2+ state"
+    },
+    "application": "Foliar spray when youngest leaves show ivory-white/yellow interveinal chlorosis with green veins.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Stains clothing and equipment with rust marks; wash spray pump after use.",
+      "Do not ingest."
+    ],
+    "avoid_when": [
+      "Midday direct sun; spray in cool morning or evening."
+    ],
+    "applicable_to": [
+      "sugarcane:iron_deficiency",
+      "rice:iron_deficiency",
+      "chilli:iron_deficiency",
+      "cotton:iron_deficiency"
+    ],
+    "source": "ICAR-SBI Coimbatore Sugarcane Chlorosis Bulletin",
+    "verified": false
+  },
+  {
+    "key": "magnesium_sulphate_foliar",
+    "type": "fertilizer",
+    "display_name": {
+      "en": "Magnesium Sulphate (Epsom Salt - Mg Deficiency Correction)",
+      "hi": "मैग्नीशियम सल्फेट (मैग्नीशियम की कमी सुधार)",
+      "kn": "ಮೆಗ್ನೀಸಿಯಮ್ ಸಲ್ಫೇಟ್ (ಮೆಗ್ನೀಸಿಯಮ್ ಕೊರತೆ ನಿವಾರಣೆ)",
+      "ta": "மெக்னீசியம் சல்பேட் (மெக்னீசியம் குறைபாடு சரிசெய்தல்)",
+      "te": "మెగ్నీషియం సల్ఫేట్ (మెగ్నీషియం లోప నివారణ)"
+    },
+    "active_ingredient": "Magnesium Sulphate Heptahydrate (Mg 9.6%, S 12%)",
+    "dose": {
+      "per_litre_water": "10.0 g (1.0% solution)",
+      "per_acre": "2.0 kg in 200 L water",
+      "notes": "Corrects interveinal reddening / chlorosis on older leaves"
+    },
+    "application": "Foliar spray when older lower leaves develop interveinal yellowing (or purplish-red in cotton) while main veins remain green.",
+    "pre_harvest_interval_days": 0,
+    "safety": [
+      "Safe agricultural salt; non-hazardous to handling.",
+      "Store dry to avoid caking."
+    ],
+    "avoid_when": [
+      "Do not exceed recommended 1% concentration on sensitive foliage."
+    ],
+    "applicable_to": [
+      "cotton:magnesium_deficiency",
+      "tomato:magnesium_deficiency",
+      "potato:magnesium_deficiency",
+      "chilli:magnesium_deficiency"
+    ],
+    "source": "ICAR-CICR Cotton Leaf Reddening Advisory & TNAU Portal",
+    "verified": false
+  }
+]

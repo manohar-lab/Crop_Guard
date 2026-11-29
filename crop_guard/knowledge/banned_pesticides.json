@@ -1,0 +1,64 @@
+{
+  "banned_pesticides": [
+    {
+      "name": "Monocrotophos",
+      "aliases": ["monocrotophos", "nuvacron", "monocil"],
+      "status": "banned_on_vegetables",
+      "reason": "Highly hazardous organophosphate banned on vegetables and under CIB&RC phased bans"
+    },
+    {
+      "name": "Endosulfan",
+      "aliases": ["endosulfan", "thiodan"],
+      "status": "banned",
+      "reason": "Completely banned in India by Supreme Court order due to high toxicity and environmental persistence"
+    },
+    {
+      "name": "Methyl Parathion",
+      "aliases": ["methyl parathion", "metacid"],
+      "status": "banned",
+      "reason": "Banned for manufacture, import and use in India"
+    },
+    {
+      "name": "Diazinon",
+      "aliases": ["diazinon", "basudin"],
+      "status": "banned",
+      "reason": "Banned for manufacture, import and use in agriculture"
+    },
+    {
+      "name": "Phorate",
+      "aliases": ["phorate", "thimet"],
+      "status": "restricted",
+      "reason": "Banned / phased out for major crops due to extreme mammalian toxicity"
+    },
+    {
+      "name": "Phosphamidon",
+      "aliases": ["phosphamidon", "dimecron"],
+      "status": "banned",
+      "reason": "Banned under CIB&RC Gazette notification"
+    },
+    {
+      "name": "Carbofuran",
+      "aliases": ["carbofuran", "furadan"],
+      "status": "restricted",
+      "reason": "Restricted/phased out formulation banned on fruits and vegetables"
+    },
+    {
+      "name": "Dichlorvos",
+      "aliases": ["dichlorvos", "ddvp"],
+      "status": "banned",
+      "reason": "Banned by Ministry of Agriculture notification"
+    },
+    {
+      "name": "Triazophos",
+      "aliases": ["triazophos"],
+      "status": "restricted",
+      "reason": "Restricted use under CIB&RC guidelines"
+    },
+    {
+      "name": "Alachlor",
+      "aliases": ["alachlor", "lasso"],
+      "status": "banned",
+      "reason": "Banned under Gazette notification"
+    }
+  ]
+}
